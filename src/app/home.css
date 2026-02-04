@@ -1,0 +1,101 @@
+.home-container{
+  min-height:100vh;
+  background: linear-gradient(135deg,#1f1c2c,#928dab);
+  color:white;
+  padding:40px;
+  font-family: system-ui, sans-serif;
+}
+
+.home-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:40px;
+}
+
+.user-box{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.user-avatar{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  border:2px solid white;
+  object-fit:cover;
+}
+
+.rooms-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:20px;
+}
+
+.room-card{
+  background:rgba(255,255,255,0.12);
+  backdrop-filter: blur(8px);
+  padding:20px;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+  transition:.25s;
+}
+
+.room-card:hover{
+  transform:translateY(-6px);
+  background:rgba(255,255,255,0.18);
+}
+
+.room-name{
+  font-size:20px;
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.room-users{
+  font-size:14px;
+  opacity:.8;
+  margin-bottom:14px;
+}
+
+.room-actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:8px 14px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.btn-enter{
+  background:#7c4dff;
+  color:white;
+}
+
+.btn-edit{
+  background:#00c853;
+  color:white;
+}
+
+.btn-delete{
+  background:#ff5252;
+  color:white;
+}
+
+.create-btn{
+  margin-top:40px;
+  background:#ff79c6;
+  color:white;
+  padding:14px 22px;
+  font-size:16px;
+  border:none;
+  border-radius:14px;
+  cursor:pointer;
+  box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
